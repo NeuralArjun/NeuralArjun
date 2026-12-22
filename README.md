@@ -10,6 +10,8 @@ Building intelligent systems at **TriQuantum Intelligent Systems**, India ðŸ‡®ðŸ
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge)
 ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-6E40C9?style=for-the-badge)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/arjunp369/)
+
 </div>
 
 ---
