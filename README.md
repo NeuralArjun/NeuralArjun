@@ -1,16 +1,14 @@
 <div align="center">
 
-# Hi, I'm Arjun Purushothaman 👋
+# Hi, I'm Arjun Purushothaman, PMP® 👋
 
-### AI Engineer · Machine Learning · Computer Vision · NLP
+### AI Engineering Trainee @ akumenbyQ · Founder, TriQuantum Intelligent Systems
 
-Building intelligent systems at **TriQuantum Intelligent Systems**, India 🇮🇳
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-6E40C9?style=for-the-badge)
+Python · Machine Learning · Generative AI · Computer Vision &nbsp;|&nbsp; Kerala, India
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/arjunp369/)
+![PMP](https://img.shields.io/badge/PMP®-Certified-4A2D7F?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 </div>
 
@@ -18,14 +16,11 @@ Building intelligent systems at **TriQuantum Intelligent Systems**, India 🇮�
 
 ## 🧠 About me
 
-```python
-arjun = {
-    "role": "AI Engineer",
-    "location": "India",
-    "focus": ["Computer Vision", "OCR", "NLP", "AI-powered applications"],
-    "goal": "Turn models into tools people can actually use",
-}
-```
+I spent 10+ years keeping operations, contracts and IT systems running in oil and gas at **Kuwait Oil Company** and **Kuwait National Petroleum Company**. Today I apply Python, machine learning and generative AI to the kind of operational problems I used to solve by hand.
+
+- 🔭 Building **TriAgentOS**, an open-source AI operating system, at TriQuantum Intelligent Systems
+- 🌱 Learning generative AI, LLMs, AI agents and prompt engineering
+- 🤝 Open to AI/ML Engineer, Data Analyst, AI Project Manager and Digital Transformation roles (on-site or hybrid, across India)
 
 ## 🚀 Featured projects
 
@@ -51,15 +46,31 @@ Object detection, invoice OCR and complaint analysis in one Streamlit dashboard.
 
 | Area | Tools |
 |---|---|
-| **Languages** | Python, TypeScript |
-| **AI and ML** | scikit-learn, Hugging Face Transformers, Gemini |
+| **Languages** | Python, TypeScript, C#, SQL |
+| **AI and data** | Pandas, NumPy, scikit-learn, Hugging Face Transformers, Generative AI, AI agents |
 | **Vision and OCR** | OpenCV, YOLOv8, Tesseract, EasyOCR, PaddleOCR |
-| **Apps and backend** | Streamlit, React, Node.js, Express, Supabase |
+| **Apps and backend** | Streamlit, React, Node.js, Express, Supabase, ASP.NET |
 
----
+## 💼 Experience
 
-<div align="center">
+| Role | Company | Period |
+|---|---|---|
+| AI Engineering Trainee | akumenbyQ, Kochi | Oct 2026 – Present |
+| Operations Manager | Creaspark | May 2026 – Sep 2026 |
+| Multi Discipline Engineer | Kuwait Oil Company | Dec 2019 – May 2026 |
+| Admin Supervisor Engineer | Kuwait National Petroleum Company | Jul 2017 – Dec 2019 |
+| Software Engineer | TryCatch Technologies | Mar 2013 – Jun 2014 |
 
-**Open to collaborating on AI and machine learning projects.**
+**Highlight:** designed and implemented an Electronic Contract Management System (ECMS) at Kuwait Oil Company.
 
-</div>
+## 🎓 Education
+
+- **Master of Computer Applications**, Dr. C. V. Raman University
+- **Bachelor of Computer Application**, Kannur University
+
+## 📜 Certifications
+
+- **Project Management Professional (PMP)®**, Project Management Institute (2025)
+- **AI Foundations**, OpenAI (2026)
+- **Python Programming Certified User**, Illinois Institute of Technology (2025)
+- **Build With AI Kochi** (participant), Hack2skill (2026)
