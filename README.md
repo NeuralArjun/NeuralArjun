@@ -40,7 +40,7 @@ Object detection, invoice OCR and complaint analysis in one Streamlit dashboard.
 - Outfit recommendations, wear tracking and cost-per-wear analytics
 - Laundry and travel planning
 
-`React` `TypeScript` `Node.js` `Express` `Supabase` `Gemini Vision`
+`React` `TypeScript` `Node.js` `Express` `Firebase` `Gemini Vision`
 
 ## 🛠️ Tech stack
 
@@ -49,7 +49,7 @@ Object detection, invoice OCR and complaint analysis in one Streamlit dashboard.
 | **Languages** | Python, TypeScript, C#, SQL |
 | **AI and data** | Pandas, NumPy, scikit-learn, Hugging Face Transformers, Generative AI, AI agents |
 | **Vision and OCR** | OpenCV, YOLOv8, Tesseract, EasyOCR, PaddleOCR |
-| **Apps and backend** | Streamlit, React, Node.js, Express, Supabase, ASP.NET |
+| **Apps and backend** | Streamlit, React, Node.js, Express, Firebase, ASP.NET |
 
 ## 💼 Experience
 
